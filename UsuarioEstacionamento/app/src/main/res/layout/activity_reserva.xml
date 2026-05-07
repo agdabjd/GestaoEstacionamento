@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/txtVaga"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vaga"
+        android:textSize="22sp"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/editPlaca"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Placa do carro"/>
+
+    <EditText
+        android:id="@+id/editHoras"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Horas"
+        android:inputType="number"/>
+
+    <Button
+        android:id="@+id/btnConfirmar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Confirmar"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
